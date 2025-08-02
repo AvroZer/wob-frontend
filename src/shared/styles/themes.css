@@ -1,0 +1,53 @@
+.theme-blue {
+	--primary: oklch(0.546 0.245 262.881);
+	--primary-fg: oklch(0.95 0 0);
+}
+.dark .theme-blue {
+	--primary: oklch(0.3 0.2 262.881);
+	--primary-fg: oklch(0.95 0 0);
+}
+
+.theme-lime {
+	--primary: oklch(0.648 0.2 131.684);
+	--primary-fg: oklch(0.1 0 0);
+}
+.dark .theme-lime {
+	--primary: oklch(0.4 0.2 131.684);
+	--primary-fg: oklch(0.95 0 0);
+}
+
+.theme-emerald {
+	--primary: oklch(0.596 0.145 163.225);
+	--primary-fg: oklch(0.1 0 0);
+}
+.dark .theme-emerald {
+	--primary: oklch(0.35 0.145 163.225);
+	--primary-fg: oklch(0.95 0 0);
+}
+
+.theme-red {
+	--primary: oklch(0.62 0.2 30);
+	--primary-fg: oklch(0.95 0 0);
+}
+.dark .theme-red {
+	--primary: oklch(0.4 0.2 30);
+	--primary-fg: oklch(0.95 0 0);
+}
+
+.theme-purple {
+	--primary: oklch(0.5 0.2 300);
+	--primary-fg: oklch(0.95 0 0);
+}
+.dark .theme-purple {
+	--primary: oklch(0.3 0.2 300);
+	--primary-fg: oklch(0.95 0 0);
+}
+
+.theme-orange {
+	--primary: oklch(0.7 0.2 50);
+	--primary-fg: oklch(0.1 0 0);
+}
+.dark .theme-orange {
+	--primary: oklch(0.5 0.2 50);
+	--primary-fg: oklch(0.95 0 0);
+}
